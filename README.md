@@ -3,7 +3,7 @@
 A public research project investigating neural chess engines, search efficiency, network compression and reproducible engine evaluation.
 
 ## Research scope
-Preserve recoverable Tambora versions and checkpoints, including unsuccessful experiments. Establish comparable engine ratings and publish experimental protocols, raw results and limitations.
+Preserve the complete Tambora lineage, including Generation 1, Generation 2, Generation 3, Generation 4 (including the 390m checkpoint), and subsequent versions, including unsuccessful experiments. Establish comparable engine ratings and publish experimental protocols, raw results and limitations.
 
 ## Research standards
 See [research SOP](docs/research-sop.md), [rating SOP](docs/rating-sop.md), [experiment registry](experiments/README.md) and [version registry](versions/README.md).
