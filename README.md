@@ -2,14 +2,11 @@
 
 A public research project investigating neural chess engines, search efficiency, network compression and reproducible engine evaluation.
 
-## Research scope
-Preserve the complete Tambora lineage, including Generation 1, Generation 2, Generation 3, Generation 4 (including the 390m checkpoint), and subsequent versions, including unsuccessful experiments. Establish comparable engine ratings and publish experimental protocols, raw results and limitations.
+## Version 1.0
+The first documented public baseline is the 20-block, 256-channel residual network, represented by the 390m checkpoint (390,000,128 accepted training positions). Earlier prototypes are historical research, not numbered public releases.
 
-## Research standards
-See [research SOP](docs/research-sop.md), [rating SOP](docs/rating-sop.md), [experiment registry](experiments/README.md) and [version registry](versions/README.md).
+## Research scope
+Preserve Tambora releases, checkpoints, experimental protocols, raw results and limitations. Establish comparable engine ratings and publish reproducible investigations, including negative results.
 
 ## Status
-The 390m checkpoint is undergoing a preliminary historical Stockfish screening tournament. Absolute engine Elo is not established. Historical results are provisional until source artifacts are recovered and verified.
-
-## Availability
-Source code and weights are pending inventory and licensing review. Do not interpret this repository as a release of engine binaries or model weights.
+Version 1.0 is undergoing preliminary historical Stockfish screening. Absolute engine Elo is not established. Source code and weights are pending inventory and licensing review; this designation is not yet a published binary or model release.
