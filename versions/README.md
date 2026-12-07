@@ -1,13 +1,8 @@
 # Tambora version registry
 
-All generations belong to the Tambora research project.
-
-| Version | Status | Rating evidence |
+| Version | Model | Status |
 |---|---|---|
-| Tambora Gen1 | Historical; inventory pending | ~2000 reported; scale unverified |
-| Tambora Gen2 | Discontinued experiment; inventory pending | Unrated |
-| Tambora Gen3 | Historical; inventory pending | Unrated |
-| Tambora Gen4 / 390m | Existing model; inventory pending | Local engine screening ongoing |
-| Tambora SVD variants | Experimental; inventory pending | Unrated |
+| 1.0 | 20×256 residual network, 390m reference checkpoint | First documented public baseline; source and weights pending release |
+| Experimental variants | SVD and spectral interventions on the 390m checkpoint | Research branches, not numbered releases |
 
-Preserve all recoverable source versions, checkpoints, configurations, and results. Record hashes, training provenance, licenses and rating methodology before release. Do not publish credentials or unreviewed third-party assets.
+Earlier prototypes remain historical research and are not assigned public version numbers. Future releases must identify source commits, checkpoint SHA-256 hashes, configurations, evaluation protocols and licensing. Preserve historical artifacts without implying they have been recovered or independently verified.
